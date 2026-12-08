@@ -1,0 +1,9 @@
+{
+  "name": "hair-by-ife",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hair by Ife premium brand website and appointment enquiries",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
+}
